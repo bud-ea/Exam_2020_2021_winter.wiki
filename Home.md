@@ -1,5 +1,5 @@
 # My project
 jhksdjhfk
-[ivanov](11111)
+[ivanov](https://github.com/bud-ea/Exam_2020_2021_winter/wiki/ivanov)
 petrov
 sidorov
