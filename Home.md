@@ -1,13 +1,20 @@
 # My project
 о чем проект
 
-Команда проекта: [ivanov](https://github.com/bud-ea/Exam_2020_2021_winter/wiki/ivanov)
+### Команда проекта: 
+
+[ivanov](https://github.com/bud-ea/Exam_2020_2021_winter/wiki/ivanov)
+
 petrov
+
 sidorov
 
-Документация:
+### Документация:
+
 Структура репозитория
+
 Диаграмма классов
+
 Диаграмма прецедентов использования
 
 Docker
